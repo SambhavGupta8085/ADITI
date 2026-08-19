@@ -36,4 +36,6 @@ ADITI-AI/
 ├── FrontEnd/          # GUI design files, images, and UI components
 ├── Data/              # Chat logs, history, and temporary audio files
 ├── main.py            # Main entry point for the assistant
-└── requirements.txt   # Dependencies
+└── requirements.txt   # Dependencies 
+
+Project Link- https://drive.google.com/file/d/1JDsZE8uKispG57ALpSlbcORYnWeuNE9V/view?usp=sharing
